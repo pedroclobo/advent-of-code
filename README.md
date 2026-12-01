@@ -8,6 +8,7 @@ Starting in 2025, the event has been shortened to run from December 1st through 
 
 | Year | Language    | Stars | Progress                                           |
 | ---- | ----------- | ----- | -------------------------------------------------- |
+| 2026 | Rust        | 2/24  | ★ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆                            |
 | 2025 | Rust        | 24/24 | ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★                            |
 | 2024 | C++         | 31/50 | ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆  |
 | 2023 | Python/Rust | 16/50 | ★ ★ ★ ★ ★ ★ ★ ★ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆ ☆  |
